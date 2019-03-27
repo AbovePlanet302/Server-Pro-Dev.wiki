@@ -1,0 +1,1 @@
+If you would like support you can join the discord server or make a new Issue
