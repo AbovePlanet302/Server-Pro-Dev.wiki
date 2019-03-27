@@ -1,1 +1,1 @@
-If you would like support you can join the discord server or make a new Issue
+If you would like support you can join the discord server or make a new [Issue](https://github.com/AbovePlanet302/Server-Pro-Dev/issues) If you want to join the Discord Server click [Here](https://discord.gg/TkgRmpy)
